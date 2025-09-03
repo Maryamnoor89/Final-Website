@@ -46,7 +46,7 @@ li a{
     font-size: 14px;
     margin-right: 25px;
 }
-.video video{
+.video img{
     width: 100%;
     height: auto;
     display: block;
@@ -134,7 +134,7 @@ li a{
 
 }
 
-.left video {
+.left img {
     display: flex;
     width: 100%; /* Makes the video responsive */
     height: auto; 
@@ -493,7 +493,7 @@ body {
     padding: 20px;
     /* background-color: aqua; */
 }
-.leftside-video video{
+.leftside-video img{
     outline: #ffd700 double;
 }
 .rightside-text{
@@ -548,7 +548,7 @@ body {
     text-align: justify;
     /* background-color: purple; */
 }
-.rightside-video video{
+.rightside-video img{
     outline: #ffd700 double;
 }
 .leftside-text h1{
